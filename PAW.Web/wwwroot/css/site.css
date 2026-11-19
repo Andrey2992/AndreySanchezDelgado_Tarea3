@@ -1,0 +1,51 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.exchange-rate-card {
+  position: fixed;
+  top: 76px;
+  right: 18px;
+  z-index: 1030;
+  width: 245px;
+  padding: 14px 16px;
+  color: #fff;
+  background: linear-gradient(145deg, #173b67, #0d6efd);
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(12, 42, 78, 0.25);
+}
+
+.exchange-rate-header,
+.exchange-rate-content > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exchange-rate-header { margin-bottom: 10px; font-weight: 700; }
+.exchange-rate-header button { color: inherit; background: transparent; border: 0; font-size: 1.25rem; }
+.exchange-rate-content { display: grid; gap: 5px; font-size: 0.9rem; }
+.exchange-rate-card small { display: block; margin-top: 9px; opacity: 0.75; font-size: 0.7rem; }
+
+@media (max-width: 900px) {
+  .exchange-rate-card { position: static; width: auto; margin: 0 12px 18px; }
+}

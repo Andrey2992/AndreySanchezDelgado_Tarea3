@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PAW.Web\\PAW.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PAW.MinimalAPI\\PAW.MinimalAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
